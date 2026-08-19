@@ -15,3 +15,6 @@ Estimating the value of pi using the Monte Carlo method and simulating it.
 ---version 2---
 1. Plot the quarter circle and the square using matplotlib
 2. Add a slider for user to choose no. of points plotted and no. of trials
+
+---version 3---
+1. Simulate the plotting of points and animate it.
