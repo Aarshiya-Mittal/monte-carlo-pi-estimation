@@ -11,3 +11,7 @@ Estimating the value of pi using the Monte Carlo method and simulating it.
 6. Store the x,y coordinates in lists for plotting
 7. Calculate the mean value of pi and the %error
 8. Plot all the points for any one trial using matplotlib
+
+---version 2---
+1. Plot the quarter circle and the square using matplotlib
+2. Add a slider for user to choose no. of points plotted and no. of trials
